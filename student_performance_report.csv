@@ -1,0 +1,16 @@
+student_id,name,subject,marks,result
+1,Arun,Maths,85,Pass
+1,Arun,Science,78,Pass
+2,Priya,Maths,92,Pass
+2,Priya,Science,88,Pass
+3,Kumar,Maths,45,Fail
+3,Kumar,Science,50,Pass
+4,Sneha,Maths,75,Pass
+4,Sneha,Science,82,Pass
+4,Sneha,English,68,Pass
+5,Rahul,Maths,90,Pass
+5,Rahul,Science,88,Pass
+5,Rahul,English,92,Pass
+6,Divya,Maths,55,Pass
+6,Divya,Science,60,Pass
+6,Divya,English,58,Pass
